@@ -1,3 +1,5 @@
+![logo](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/logo.png)
+
 🖥Bienvenido a la wiki de twIQ_2021-snake-tripulantes!🖥
 
 1️⃣ Para empezar quiero poner en contexto por lo que ha pasado este grupo, nada mas empezar el trabajo un compañero de los tres que éramos abandono la carrera y tuvimos que seguir ayudándonos entre nosotros mi compañera Katty y yo, los dos juntos y como un equipo hemos trabajo y lo hemos dado todo para sacar este trabajo adelante, así que espero que os guste a todos este proyecto y que os divirtáis muchísimo porque para eso lo hemos creado.
