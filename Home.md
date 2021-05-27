@@ -30,7 +30,7 @@ A POR LA MEJOR PUNTUACION!!! 🤟🏼.
 
 
 Diagrama de flujo
-![diagrama de flujo](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/diagrama%20de%20flujo.png)
+![diagrama de flujo](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Image/diagrama%20de%20flujo.png)
 
  
 
