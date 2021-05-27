@@ -29,7 +29,8 @@ Esta ha sido la descripción de nuestro juego de snake, espero que te hayan entr
 A POR LA MEJOR PUNTUACION!!! 🤟🏼.
 
 
-Diagrama de flujo
+**Diagrama de flujo**
+
 ![diagrama de flujo](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Image/diagrama%20de%20flujo.png)
 
  
