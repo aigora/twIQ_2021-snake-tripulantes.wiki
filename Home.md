@@ -28,7 +28,7 @@
 
 Esta ha sido la descripción de nuestro juego de snake, espero que te hayan entrado muchas ganas de jugar a nuestro juego, si es así espero que te lo pases genial jugando. Un saludo y mucha suerte ❤. 
 
-A POR LA MEJOR PUNTUACION!!! 🤟🏼.
+A POR LA MEJOR PUNTUACIÓN!!! 🤟🏼.
 
 
 **Diagrama de flujo**
