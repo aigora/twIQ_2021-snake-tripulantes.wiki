@@ -16,6 +16,8 @@
 
 6️⃣ Ya casi terminando creamos un void con un gotoxy para las coordenadas de la serpiente de los marcos y de la comida, pintamos el marco por el que va la snake poniendo las coordenadas que queremos, además, pintamos también el marcador de los puntos, con la palabra puntos en vertical y cambiándolas de color también. En otro void guardamos la posición del cuerpo de la snake, en otro distinto dibujamos el cuerpo con las dimensiones definidas en el principio del programa y otro mas para borrarlo cuando se choque con el muro del rectángulo. A parte de todo eso generamos otro void con teclear para insertar un switch case dentro de in if en el que daremos valor a las teclas para moverse: case ARRIBA (flecha hacia arriba del teclado), case ABAJO (flecha hacia abajo del teclado), case DERECHA (flecha derecha del teclado) y por ultimo case IZQUIERDA (flecha izquierda del teclado). (parte realizada por Katty).
 
+![juego](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/juego.png)
+
 7️⃣ Para terminar hacemos un void para indicar la comida, para ello realizamos un if con gotoxy y un bucle, para que el cuerpo de la comida aparezca aleatoriamente por el rectángulo de juego hasta que el jugador pierda, cada vez que se coma una comida a la snake se le sumara uno en su cuerpo, es decir, se hará mas larga, así el juego será un poco mas complicado. Y por ultimo, hacemos un bool con game over, para terminar el juego y dejar de manejar la serpiente y volver a elegir una de las opciones del menú (realizado por Antonio).
 
 Esta ha sido la descripción de nuestro juego de snake, espero que te hayan entrado muchas ganas de jugar a nuestro juego, si es así espero que te lo pases genial jugando. Un saludo y mucha suerte ❤. 
