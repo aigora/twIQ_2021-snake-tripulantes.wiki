@@ -14,7 +14,9 @@
 
 7️⃣ Para terminar hacemos un void para indicar la comida, para ello realizamos un if con gotoxy y un bucle, para que el cuerpo de la comida aparezca aleatoriamente por el rectángulo de juego hasta que el jugador pierda, cada vez que se coma una comida a la snake se le sumara uno en su cuerpo, es decir, se hará mas larga, así el juego será un poco mas complicado. Y por ultimo, hacemos un bool con game over, para terminar el juego y dejar de manejar la serpiente y volver a elegir una de las opciones del menú (realizado por Antonio).
 
-Esta ha sido la descripción de nuestro juego de snake, espero que te hayan entrado muchas ganas de jugar a nuestro juego, si es así espero que te lo pases genial jugando. Un saludo y mucha suerte ❤. A POR LA MEJOR PUNTUACION!!! 🤟🏼.
+Esta ha sido la descripción de nuestro juego de snake, espero que te hayan entrado muchas ganas de jugar a nuestro juego, si es así espero que te lo pases genial jugando. Un saludo y mucha suerte ❤. 
+
+A POR LA MEJOR PUNTUACION!!! 🤟🏼.
 
  
 
