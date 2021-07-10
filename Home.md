@@ -62,4 +62,4 @@ tienes que mirar si la carta que tienes te puede servir para ganar al ordenador 
 4️⃣ Por último el objetivo del trabajo que he realizado ha sido aprender y tener mas agilidad a la hora de programar en C, y diferenciar claramente, la diferencia de lenguaje C del lenguaje en C++, cosa que antes no podía, o no me daba cuenta. Dicho esto, espero que el juego os encante y lo probéis muchas veces, y que os saque vuestra vena competitiva y ganadora, para poder ganar a un ordenador, cosa que con este juego es posible. A POR TODAS!! 🤟🏼❤
 
 
-
+#### DIAGRAMA DE FLUJO
