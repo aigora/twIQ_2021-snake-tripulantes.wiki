@@ -44,6 +44,12 @@ y si dices que si te da una carta a ti y al ordenador y que empiece el juego;
 
 tienes que mirar si la carta que tienes te puede servir para ganar al ordenador y acercarte a las 7 y media, si no es el caso pides otra carta, y así todo el rato hasta que pienses que puedes ganar al ordenador o hasta que te pases, si antes de pasarte te quieres plantar, es tan fácil como decir que no quieres otra carta cuando te lo pregunte, y depende de o que tenga el ordenador, habrás ganado o no, recuerda que en caso de empate el ordenador también gana.
 
+#### pierdes/empatas
+
+![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/pierdes-empatas.png)
+
+#### ganas
+
 
 
  Después de saber el ganador, puedes salir del juego, o si te apetece volver a jugar puedes hacerlo otra vez contestando a la pregunta con "s" (si).
