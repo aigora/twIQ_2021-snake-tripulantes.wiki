@@ -31,11 +31,16 @@
 
 
 3️⃣ La guía de utilización del programa no es difícil, nada mas iniciar el programa, te da la bienvenida al juego y te pregunta si quieres una carta, tienes que contestar con "s" (si) o con "n" (no),
+
 ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/bienvenida.png)
 
 en el segundo caso no se te dará carta y perderás la partida directamente,
 
+![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/no%20quieres%20carta.png)
+
 y si dices que si te da una carta a ti y al ordenador y que empiece el juego; 
+
+
 
 tienes que mirar si la carta que tienes te puede servir para ganar al ordenador y acercarte a las 7 y media, si no es el caso pides otra carta, y así todo el rato hasta que pienses que puedes ganar al ordenador o hasta que te pases, si antes de pasarte te quieres plantar, es tan fácil como decir que no quieres otra carta cuando te lo pregunte, y depende de o que tenga el ordenador, habrás ganado o no.
 
