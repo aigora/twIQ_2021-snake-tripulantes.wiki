@@ -12,19 +12,19 @@
 
  ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/do-while.png)
 
-*if-else*
+#### if-else
 
  ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/if-else.png)
 
-*switch-case y strcpy*
+#### switch-case y strcpy
 
 ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/switch-case%20y%20strcpy.png)
 
-*typedef*
+#### typedef
 
 ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/typedef.png)
 
-*void*
+#### void
 
 ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/void.png)
 
