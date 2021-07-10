@@ -8,14 +8,17 @@
 
 2️⃣ Las funciones implementadas en el juego son principalmente tres, los do - while, switch - case y los void, aunque también podemos encontrar if - else, aparte, también utilizo dos cosas que son typedef y strcpy, los cuales sirven para: typedef, sirve para nombrar objetos nombrados anteriormente, y los acompaño de enum o struct, para que el código no aparezca muy sobrecargado y lioso, y strcpy sirve para copiar el contenido de una cadena a otra, por el mismo motivo, para que no parezca tan denso y lioso.
 
-"do-while"
+*do-while
  ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/do-while.png)
 
-"if-else"
+*if-else
  ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/if-else.png)
 
-"switch-case y strcpy"
+*switch-case y strcpy
 ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/switch-case%20y%20strcpy.png)
+
+*typedef
+![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/typedef.png)
 
 3️⃣ La guía de utilización del programa no es difícil, nada mas iniciar el programa, te da la bienvenida al juego y te pregunta si quieres una carta, tienes que contestar con "s" (si) o con "n" (no),
 
