@@ -7,7 +7,7 @@
 1️⃣ Para empezar a explicar el contenido de mi trabajo, me gustaría decir que es un juego "sencillo" en el cual solo tienes que ir viendo cuanto es la suma de tus cartas, intentar conseguir 7 y media y sobre todo no pasarse, si te pasas pierdes (aunque sea por 0.5), así que hay que estar muy atento, he de decir de que en caso de empate, también pierdes, así que hay que estar atentos también a la puntuación del ordenador en cada partida.
 
 2️⃣ Las funciones implementadas en el juego son principalmente tres, los do - while, switch - case y los void, aunque también podemos encontrar if - else, aparte, también utilizo dos cosas que son typedef y strcpy, los cuales sirven para: typedef, sirve para nombrar objetos nombrados anteriormente, y los acompaño de enum o struct, para que el código no aparezca muy sobrecargado y lioso, y strcpy sirve para copiar el contenido de una cadena a otra, por el mismo motivo, para que no parezca tan denso y lioso.
- ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/do-while.png) 
+ ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/do-while.png) ![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/if-else.png)
 
 3️⃣ La guía de utilización del programa no es difícil, nada mas iniciar el programa, te da la bienvenida al juego y te pregunta si quieres una carta, tienes que contestar con "s" (si) o con "n" (no),
 
