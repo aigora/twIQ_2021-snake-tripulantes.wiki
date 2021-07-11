@@ -63,3 +63,5 @@ tienes que mirar si la carta que tienes te puede servir para ganar al ordenador 
 
 
 #### DIAGRAMA DE FLUJO
+
+![](https://github.com/aigora/twIQ_2021-snake-tripulantes/blob/master/Images/diagrama%20de%20flujo.png)
